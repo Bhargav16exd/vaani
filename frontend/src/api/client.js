@@ -1,8 +1,10 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL ?? "https://api.hivaani.in";
+
 export async function transcribeAudio(audioBlob) {
   const formData = new FormData();
   formData.append("file", audioBlob, "recording.webm");
 
-  const response = await fetch("/api/transcribe", {
+  const response = await fetch(`${API_BASE_URL}/api/transcribe`, {
     method: "POST",
     body: formData,
   });
@@ -16,7 +18,7 @@ export async function transcribeAudio(audioBlob) {
 }
 
 export async function streamQuery(query, onEvent, language) {
-  const response = await fetch("/api/query", {
+  const response = await fetch(`${API_BASE_URL}/api/query`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ query, language }),

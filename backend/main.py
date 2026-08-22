@@ -6,9 +6,15 @@ from backend.api.transcribe import router as transcribe_router
 
 app = FastAPI(title="Voice RAG Prototype")
 
+ALLOWED_ORIGINS = [
+    "https://www.hivaani.in",
+    "https://hivaani.in",
+    "http://localhost:5173",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=ALLOWED_ORIGINS,
     allow_methods=["*"],
     allow_headers=["*"],
 )
