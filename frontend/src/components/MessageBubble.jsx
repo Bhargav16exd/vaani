@@ -34,7 +34,7 @@ export default function MessageBubble({ message }) {
               : "card px-4 py-2.5 text-sm text-ink-950"
           }
         >
-          {message.status === "generating" && !message.text ? (
+          {!message.text && (message.status === "generating" || message.status === "streaming") ? (
             <span className="inline-flex gap-1">
               <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-ink-950/40 [animation-delay:-0.2s]" />
               <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-ink-950/40" />
