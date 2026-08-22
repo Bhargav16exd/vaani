@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f8f7e8;
+  color: #141311;
+}
+
+::selection {
+  background: rgba(185, 156, 242, 0.45);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 19, 17, 0.15);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 19, 17, 0.28);
+}
+
+.card {
+  background: #fffdf3;
+  border: 1.5px solid #141311;
+  border-radius: 1.25rem;
+}
+
+.card-flat {
+  background: #f1efd8;
+  border: 1.5px solid #141311;
+  border-radius: 1.25rem;
+}
+
+.btn-sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1.5px solid #141311;
+  border-radius: 0.9rem;
+  font-weight: 600;
+  box-shadow: 4px 4px 0 0 #141311;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-sticker:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 0 #141311;
+}
+.btn-sticker:active {
+  transform: translate(0, 0);
+  box-shadow: 2px 2px 0 0 #141311;
+}
+
+.pill-tab {
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+.pill-tab.active {
+  background: #fffdf3;
+  border-color: #141311;
+}
+
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #fffdf3;
+}
+
+.text-italic-serif {
+  font-family: "Fraunces", serif;
+  font-style: italic;
+}
